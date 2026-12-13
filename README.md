@@ -1,174 +1,91 @@
 
 <div align="center">
 
-# ✨ HI, I'M
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:6A11CB,100:2575FC&height=200&section=header&text=Welcome%20To%20My%20GitHub&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=35&duration=2500&pause=1000&color=B56CFF&center=true&vCenter=true&width=700&lines=VISHALINI+KANNAN;ECE+UNDERGRADUATE;SEMICONDUCTOR+ENTHUSIAST;CYBERSECURITY+ENTHUSIAST" />
+<a href="https://github.com/vishalinikannan708-svg">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&duration=2500&pause=1000&color=FF4B91&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Vishalini+Kannan;ECE+Undergraduate;Semiconductor+Technology+Enthusiast;Cybersecurity+Enthusiast" />
+</a>
 
 ### Electronics & Communication Engineering Undergraduate
 
-*Exploring Technology • Building Knowledge • Creating Innovation*
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Exploring+VLSI+%26+Chip+Design;Learning+Embedded+Systems;Discovering+Microelectronics;Passionate+About+Emerging+Technologies" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vishalini-kannan-30b977399/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/vishalinikannan708-svg)
-
-</div>
-
----
-
-<h2 align="center">🌌 ABOUT ME</h2>
-
-<p align="center">
-An enthusiastic Electronics and Communication Engineering undergraduate passionate about semiconductor technologies, hardware innovation and cybersecurity. I enjoy learning new technologies, exploring technical concepts and developing my skills through practical projects.
+<p>
+<a href="https://www.linkedin.com/in/vishalini-kannan-30b977399/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="https://github.com/vishalinikannan708-svg">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+</a>
 </p>
 
+</div>
+
+---
+
+## 🌷 About Me
+
+Hello! I'm **Vishalini Kannan**, an Electronics and Communication Engineering undergraduate interested in exploring technology, innovation and problem-solving.
+
+- 🎓 B.E. Electronics and Communication Engineering.
+- 🔬 Interested in Semiconductor Technology and VLSI.
+- 💡 Exploring Chip Design, Embedded Systems and Microelectronics.
+- 🔐 Passionate about Cybersecurity and Information Security.
+- 💻 Learning programming and developing technical skills.
+- 🚀 Always curious to explore emerging technologies.
+
+---
+
+## 💎 My Areas of Interest
+
 <div align="center">
 
-| 🎓 EDUCATION | 🔬 INTERESTS | 🚀 MINDSET |
-|:---:|:---:|:---:|
-| B.E. ECE | Semiconductor Technology | Continuous Learning |
-| Undergraduate | VLSI & Chip Design | Innovation |
-| Engineering | Cybersecurity | Problem Solving |
+<img src="https://img.shields.io/badge/VLSI-Design-9B59B6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Chip-Design-E74C3C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Embedded-Systems-3498DB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Microelectronics-Technology-16A085?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cybersecurity-Interest-E67E22?style=for-the-badge"/>
 
 </div>
 
 ---
 
-<h2 align="center">💎 AREAS OF INTEREST</h2>
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%">
-
-### 🔬 VLSI
-
-<img src="https://img.shields.io/badge/VLSI-Design-8B5CF6?style=for-the-badge"/>
-
-Exploring Very Large Scale Integration and digital hardware concepts.
-
-</td>
-<td align="center" width="50%">
-
-### 💠 CHIP DESIGN
-
-<img src="https://img.shields.io/badge/Chip-Design-A855F7?style=for-the-badge"/>
-
-Interested in semiconductor devices and chip architecture.
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### ⚙️ EMBEDDED SYSTEMS
-
-<img src="https://img.shields.io/badge/Embedded-Systems-3B82F6?style=for-the-badge"/>
-
-Exploring hardware and software integration.
-
-</td>
-<td align="center" width="50%">
-
-### 🔮 MICROELECTRONICS
-
-<img src="https://img.shields.io/badge/Microelectronics-Technology-EC4899?style=for-the-badge"/>
-
-Interested in electronic devices and semiconductor technologies.
-
-</td>
-</tr>
-<tr>
-<td align="center" colspan="2">
-
-### 🔐 CYBERSECURITY
-
-<img src="https://img.shields.io/badge/Cybersecurity-Information_Security-7C3AED?style=for-the-badge"/>
-
-Exploring network security and secure technology concepts.
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<h2 align="center">🛠️ TECHNICAL SKILLS</h2>
+## 🛠️ Technical Skills
 
 <div align="center">
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,mysql" />
+<img src="https://skillicons.dev/icons?i=python,java,mysql"/>
 
-### Tools & Platforms
+### Tools & Technologies
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Python-Learning-3776AB?style=flat-square&logo=python"/>
-<img src="https://img.shields.io/badge/Java-Learning-ED8B00?style=flat-square&logo=openjdk"/>
-<img src="https://img.shields.io/badge/SQL-Database-4479A1?style=flat-square&logo=mysql"/>
-<img src="https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
 
 </div>
 
 ---
 
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
+## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🔴 Smart Safety Earring with Emergency Alert System
 
-<h3 align="center">🔴 Smart Safety Earring</h3>
+An academic project focused on wearable safety technology and emergency alert functionality.
 
-<p align="center">
-<img src="https://img.shields.io/badge/PROJECT-WEARABLE_TECHNOLOGY-EF4444?style=for-the-badge"/>
-</p>
-
-An academic project focused on wearable safety technology with an emergency alert system.
-
-**Focus:**
-- Wearable technology
-- Emergency alert functionality
-- Safety-oriented innovation
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">🔵 ColorMesh</h3>
-
-<p align="center">
-<img src="https://img.shields.io/badge/PROJECT-CYBERSECURITY-6366F1?style=for-the-badge"/>
-</p>
+### 🔵 ColorMesh – Secure Network Resource Allocation
 
 An academic project exploring graph coloring for conflict-free network key and resource allocation.
 
-**Focus:**
-- Graph coloring
-- Network resource allocation
-- Security concepts
-
-</td>
-</tr>
-</table>
-
 ---
 
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=vishalinikannan708-svg&show_icons=true&theme=tokyonight&hide_border=true&title_color=BB86FC&icon_color=FF79C6"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=vishalinikannan708-svg&show_icons=true&theme=tokyonight&hide_border=true&title_color=FF4B91&icon_color=36BCF7"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalinikannan708-svg&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalinikannan708-svg&layout=compact&theme=tokyonight&hide_border=true&title_color=FF4B91"/>
 
 <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=vishalinikannan708-svg&theme=tokyonight&hide_border=true"/>
 
@@ -176,7 +93,7 @@ An academic project exploring graph coloring for conflict-free network key and r
 
 ---
 
-<h2 align="center">🌐 CONNECT WITH ME</h2>
+## 🌐 Let's Connect
 
 <div align="center">
 
@@ -185,14 +102,18 @@ An academic project exploring graph coloring for conflict-free network key and r
 </a>
 
 <a href="https://github.com/vishalinikannan708-svg">
-<img src="https://img.shields.io/badge/GitHub-My_Profile-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Vishalini_Kannan-181717?style=for-the-badge&logo=github"/>
 </a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=bold&size=19&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=LEARN+%E2%80%A2+EXPLORE+%E2%80%A2+INNOVATE;PASSIONATE+ABOUT+EMERGING+TECHNOLOGIES" />
 
 </div>
 
+<div align="center">
 
+### ✨ LEARN • EXPLORE • INNOVATE ✨
+
+**Passionate About Emerging Technologies**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575FC,50:6A11CB,100:141E30&height=120&section=footer"/>
+
+</div>
 
